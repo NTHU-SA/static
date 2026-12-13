@@ -235,7 +235,7 @@ function fileRow(file) {
           ${locationText}
         </span>
       </a>
-      <span class="file-type">${kind.label}</span>
+      <span class="file-type">${escapeHtml(kind.label)}</span>
       <span class="file-size">${formatSize(file.size)}</span>
       <span class="file-actions">
         <a class="icon-action" href="${file.url}" target="_blank" rel="noreferrer" aria-label="在新分頁開啟 ${escapeHtml(file.name)}">
