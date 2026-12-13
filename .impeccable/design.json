@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-13T05:15:00.000Z",
+  "title": "Design System: NTHU SA Static Resource Index",
+  "extensions": {
+    "colorMeta": {
+      "primary": {
+        "role": "primary",
+        "displayName": "Official Purple",
+        "canonical": "#6E619C"
+      },
+      "surface-sunken": {
+        "role": "neutral",
+        "displayName": "Purple Gray Surface",
+        "canonical": "#F3F3F7"
+      },
+      "text-primary": {
+        "role": "neutral",
+        "displayName": "Charcoal Type",
+        "canonical": "#303031"
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Main task statement."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Folder navigation, controls, and file names."
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "surface-transition",
+        "value": "100ms ease-in-out",
+        "purpose": "Default state change for text, background, and border colors."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "lg",
+        "value": "992px"
+      },
+      {
+        "name": "md",
+        "value": "768px"
+      },
+      {
+        "name": "sm",
+        "value": "520px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Search Input",
+      "kind": "input",
+      "refersTo": "search-input",
+      "description": "Searches every deployed public file.",
+      "html": "<label class=\"ds-search\"><span class=\"ds-search-icon\">⌕</span><input aria-label=\"搜尋所有檔案與資料夾\" placeholder=\"搜尋檔名或路徑\" /></label>",
+      "css": ".ds-search{position:relative;display:block}.ds-search-icon{position:absolute;left:12px;top:50%;transform:translateY(-50%);color:#6c6c6d}.ds-search input{box-sizing:border-box;width:100%;height:40px;padding:0 40px;border:1px solid #2d26501f;border-radius:6px;background:#fff;color:#303031;font:400 15px/1.6 Inter,'Noto Sans TC',system-ui,sans-serif}.ds-search input:focus-visible{border-color:#6e619c;outline:2px solid #6e619c2e;outline-offset:1px}"
+    },
+    {
+      "name": "Folder Navigation Item",
+      "kind": "nav",
+      "refersTo": "folder-navigation-item",
+      "description": "Current or available directory in the folder rail.",
+      "html": "<button class=\"ds-folder-nav is-active\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M3 7a2 2 0 0 1 2-2h5l2 2h7a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z\"/></svg><span>brand</span><small>20</small></button>",
+      "css": ".ds-folder-nav{width:220px;height:36px;padding:0 10px;display:grid;grid-template-columns:18px 1fr auto;align-items:center;gap:9px;border:0;border-radius:6px;background:transparent;color:#6c6c6d;text-align:left;font:500 14px/1.4 Inter,'Noto Sans TC',system-ui,sans-serif}.ds-folder-nav svg{width:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linejoin:round}.ds-folder-nav small{font-size:12px}.ds-folder-nav:hover{background:#f3f3f7;color:#303031}.ds-folder-nav.is-active{background:#dcdbe6;color:#5d4f8b}.ds-folder-nav:focus-visible{outline:2px solid #6e619c;outline-offset:2px}"
+    },
+    {
+      "name": "File Row",
+      "kind": "custom",
+      "refersTo": "file-browser",
+      "description": "A searchable file entry with open and download actions.",
+      "html": "<div class=\"ds-file\"><span class=\"ds-file-icon\">IMG</span><span class=\"ds-file-name\">purple-h.png<small>brand/banners</small></span><span class=\"ds-file-type\">圖片</span><span class=\"ds-file-size\">20 KB</span><button aria-label=\"下載 purple-h.png\">↓</button></div>",
+      "css": ".ds-file{min-height:66px;padding:8px 16px;display:grid;grid-template-columns:36px minmax(180px,1fr) 110px 76px 44px;align-items:center;gap:12px;border-bottom:1px solid #2d26501f;color:#303031;font:500 14px/1.4 Inter,'Noto Sans TC',system-ui,sans-serif}.ds-file:hover{background:#f3f3f7b8}.ds-file-icon{width:36px;height:36px;display:grid;place-items:center;border:1px solid #2d26501f;border-radius:6px;color:#6e619c;font-size:10px}.ds-file-name small{display:block;margin-top:2px;color:#6c6c6d;font-size:12px}.ds-file-type,.ds-file-size{color:#6c6c6d;font-size:13px;font-weight:400}.ds-file-size{font-variant-numeric:tabular-nums}.ds-file button{width:44px;height:44px;border:0;border-radius:6px;background:transparent;color:#6c6c6d}.ds-file button:hover{background:#dcdbe6;color:#5d4f8b}.ds-file button:focus-visible{outline:2px solid #6e619c;outline-offset:2px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Public Resource Index",
+    "overview": "This system turns a simple static repository into a precise public workspace. Neutral Tool UI provides the authority; the official student-association mark provides the identity. White surfaces, one purple action color, and quiet borders carry the hierarchy.",
+    "keyCharacteristics": [
+      "Task-first file discovery with no marketing hero.",
+      "Restrained purple, neutral text, and fine borders.",
+      "Direct URLs preserved from the repository structure.",
+      "Consistent keyboard, touch, light, and dark states."
+    ],
+    "rules": [
+      {
+        "name": "The One Accent Rule",
+        "body": "Purple is reserved for actions, active states, focus, and official identity; status and decoration do not create competing accent systems.",
+        "section": "colors"
+      },
+      {
+        "name": "The Content Before Chrome Rule",
+        "body": "Typography should identify the task and file before any decoration, illustration, or branding device.",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat Workspace Rule",
+        "body": "Do not add elevation to persistent content. A surface needs a shadow only if it becomes a true floating overlay.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do generate file data during build from public/.",
+      "Do preserve exact file names and public paths.",
+      "Do show an actionable empty state for searches with no results.",
+      "Do keep visible mobile controls at least 44px in both dimensions."
+    ],
+    "donts": [
+      "Don't add server-side dependencies for directory enumeration.",
+      "Don't turn file icons, cards, or branding into decorative visual clutter.",
+      "Don't hide necessary file actions behind hover-only behavior.",
+      "Don't introduce another accent color for folders or asset categories."
+    ]
+  }
+}
+
